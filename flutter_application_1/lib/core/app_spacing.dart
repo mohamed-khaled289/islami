@@ -69,4 +69,26 @@ class AppSpacing {
   static double get quranSearchFieldHeight => 55.h;
   static double get quranSearchFieldRadius => 5.r;
   static double get quranSearchIconSize => 14.r;
+
+  // Values used by the current intro screen code (added 21 Dec 2026
+  // so no raw padding/size numbers remain in screens/widgets).
+
+  // Intro logo size as a fraction of the screen (raw ratios, not
+  // scaled: multiplied by MediaQuery size in the screen).
+  static const double introLogoHeightRatio = 0.18;
+  static const double introLogoWidthRatio = 0.7;
+
+  // Intro page indicator dots as currently used in introscreens
+  // (height reuses onboardingIndicatorHeight above: same 7).
+  static double get introIndicatorInactiveWidth => 10.w;
+  static double get introIndicatorActiveWidth => 22.w;
+  static double get introIndicatorRadius => 25.r;
+
+  // Intro page (PageViewModel) paddings in oageviewwwidget.
+  static double get introPageImageTopPadding => 8.h;
+  static double get introPageImageBottomPadding => 20.h;
+  static double get introPageTitleHorizontalPadding => 24.w;
+  static double get introPageTitleTopPadding => 40.h;
+  static double get introPageTitleBottomPadding => 12.h;
+  static double get introPageBodyHorizontalPadding => 24.w;
 }
