@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/core/app_spacing.dart';
 import 'package:flutter_application_1/core/app_text_style.dart';
 import 'package:flutter_application_1/models/intromodel.dart';
 import 'package:introduction_screen/introduction_screen.dart';
@@ -11,16 +12,26 @@ PageViewModel build_page_view_model(
   final hasDescription = description != null && description.isNotEmpty;
 
   return PageViewModel(
-    decoration: const PageDecoration(
+    decoration: PageDecoration(
       pageColor: Colors.transparent,
       fullScreen: false,
       imageFlex: 6,
       bodyFlex: 3,
       contentMargin: EdgeInsets.zero,
-      imagePadding: EdgeInsets.only(top: 8, bottom: 20),
+      imagePadding: EdgeInsets.only(
+        top: AppSpacing.introPageImageTopPadding,
+        bottom: AppSpacing.introPageImageBottomPadding,
+      ),
       // top هنا هو اللي بينزّل العنوان لتحت
-      titlePadding: EdgeInsets.only(left: 24, right: 24, top: 40, bottom: 12),
-      bodyPadding: EdgeInsets.symmetric(horizontal: 24),
+      titlePadding: EdgeInsets.only(
+        left: AppSpacing.introPageTitleHorizontalPadding,
+        right: AppSpacing.introPageTitleHorizontalPadding,
+        top: AppSpacing.introPageTitleTopPadding,
+        bottom: AppSpacing.introPageTitleBottomPadding,
+      ),
+      bodyPadding: EdgeInsets.symmetric(
+        horizontal: AppSpacing.introPageBodyHorizontalPadding,
+      ),
     ),
     image: SizedBox(
       width: double.infinity,
