@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/core/app_colors.dart';
+import 'package:flutter_application_1/core/app_constants.dart';
+import 'package:flutter_application_1/core/app_text_style.dart';
+import 'package:flutter_application_1/core/text_in_app.dart';
 import 'package:flutter_application_1/models/intromodel.dart';
 import 'package:flutter_application_1/widgets/oageviewwwidget.dart';
 import 'package:introduction_screen/introduction_screen.dart';
@@ -11,7 +15,7 @@ class Introscreens extends StatelessWidget {
     final screenSize = MediaQuery.sizeOf(context);
 
     return Scaffold(
-      backgroundColor: const Color(0xff212121),
+      backgroundColor: AppColors.secondColor,
       body: SafeArea(
         child: Column(
           children: [
@@ -19,7 +23,7 @@ class Introscreens extends StatelessWidget {
             SizedBox(
               height: screenSize.height * 0.18,
               child: Image.asset(
-                'assets/images/islamilogoconstent.png',
+                AppConstants.islamiLogo,
                 width: screenSize.width * 0.7,
                 fit: BoxFit.contain,
               ),
@@ -27,81 +31,72 @@ class Introscreens extends StatelessWidget {
             // الانترو سكرين بياخد باقي المساحة بس
             Expanded(
               child: IntroductionScreen(
-                nextSemantic: 'Next',
-                next: const Text('Next', style: TextStyle(color: Colors.amber)),
-                dotsDecorator: const DotsDecorator(
-                  activeColor: Colors.amber,
-                  color: Colors.grey,
+                nextSemantic: TextInApp.nextButton,
+                next: Text(TextInApp.nextButton, style: AppTextStyle.navigationsButtonsForOnboarding),
+                dotsDecorator: DotsDecorator(
+                  activeColor: AppColors.primaryColor,
+                  color: AppColors.indicatorColor,
                   size: Size(10, 7),
                   activeSize: Size(22, 7),
-                  activeShape: RoundedRectangleBorder(
+                  activeShape: const RoundedRectangleBorder(
                     borderRadius: BorderRadius.all(Radius.circular(25)),
                   ),
                 ),
                 showBackButton: true,
-                back: const Text('Back', style: TextStyle(color: Colors.amber)),
+                back: Text(TextInApp.backButton, style: AppTextStyle.navigationsButtonsForOnboarding),
                 // ده اللي بيشيل الخط الأحمر: الـ dots ياخدوا مساحة أكبر
                 skipOrBackFlex: 1,
                 dotsFlex: 2,
                 nextFlex: 1,
-                globalBackgroundColor: const Color(0xff212121),
+                globalBackgroundColor: AppColors.secondColor,
                 pages: [
                   build_page_view_model(
                     context,
                     const IntroModel(
-                      title: 'Welcome To Islami App',
-                      image: 'assets/images/Group.png',
+                      title: TextInApp.welcomeToIslmiApp,
+                      image: AppConstants.onboardingWelcomeFrame,
                     ),
                   ),
                   build_page_view_model(
                     context,
                     const IntroModel(
-                      title: 'Welcome To Islami',
+                      title: TextInApp.welcomeToIslami,
                       description:
-                          'We Are Very Excited To Have You In \nOur Community',
-                      image: 'assets/images/moscuo.png',
-                      descriptionStyle: TextStyle(
-                        color: Color(0xffE2BE7F),
-                        fontSize: 18,
-                        fontFamily: 'Janna LT',
-                        fontWeight: FontWeight.w700,
-                      ),
+                          TextInApp.welcomeToIslamiDescription,
+                      image: AppConstants.onboardingKaaba,
                     ),
                   ),
                   build_page_view_model(
                     context,
                     const IntroModel(
-                      title: 'Reading the Quran',
-                      description: 'Read, and your Lord is the Most Generous',
-                      image: 'assets/images/Frame 3.png',
+                      title: TextInApp.readingtheQuran,
+                      description: TextInApp.readingtheQuranDescription,
+                      image: AppConstants.onboardingReadingQuran,
                     ),
                   ),
                   build_page_view_model(
                     context,
                     const IntroModel(
-                      title: 'Bearish',
+                      title: TextInApp.bearish,
                       description:
-                          'Praise the name of your Lord, the Most High',
-                      image: 'assets/images/doaa.png',
+                          TextInApp.bearishDescription,
+                      image: AppConstants.onboardingBearish,
                     ),
                   ),
                   build_page_view_model(
                     context,
                     const IntroModel(
-                      title: 'Holy Quran Radio',
+                      title: TextInApp.holyQuranRadio,
                       description:
-                          'You can listen to the Holy Quran Radio through the application for free and easily',
-                      image: 'assets/images/mice.png',
+                          TextInApp.holyQuranRadioDescription,
+                      image: AppConstants.onboardingQuranRadio,
                     ),
                   ),
                 ],
                 showNextButton: true,
-                done: const Text(
-                  'Done',
-                  style: TextStyle(
-                    color: Colors.amber,
-                    fontWeight: FontWeight.w700,
-                  ),
+                done: Text(
+                  TextInApp.finishButton,
+                  style: AppTextStyle.navigationsButtonsForOnboarding,
                 ),
                 onDone: () {
                   // On button pressed
