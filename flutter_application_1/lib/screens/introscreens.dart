@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/app_colors.dart';
 import 'package:flutter_application_1/core/app_constants.dart';
+import 'package:flutter_application_1/core/app_spacing.dart';
 import 'package:flutter_application_1/core/app_text_style.dart';
 import 'package:flutter_application_1/core/text_in_app.dart';
 import 'package:flutter_application_1/models/intromodel.dart';
@@ -22,10 +23,10 @@ class Introscreens extends StatelessWidget {
           children: [
             // اللوجو ثابت فوق
             SizedBox(
-              height: screenSize.height * 0.18,
+              height: screenSize.height * AppSpacing.introLogoHeightRatio,
               child: Image.asset(
                 AppConstants.islamiLogo,
-                width: screenSize.width * 0.7,
+                width: screenSize.width * AppSpacing.introLogoWidthRatio,
                 fit: BoxFit.contain,
               ),
             ),
@@ -40,10 +41,18 @@ class Introscreens extends StatelessWidget {
                 dotsDecorator: DotsDecorator(
                   activeColor: AppColors.primaryColor,
                   color: AppColors.indicatorColor,
-                  size: Size(10, 7),
-                  activeSize: Size(22, 7),
-                  activeShape: const RoundedRectangleBorder(
-                    borderRadius: BorderRadius.all(Radius.circular(25)),
+                  size: Size(
+                    AppSpacing.introIndicatorInactiveWidth,
+                    AppSpacing.onboardingIndicatorHeight,
+                  ),
+                  activeSize: Size(
+                    AppSpacing.introIndicatorActiveWidth,
+                    AppSpacing.onboardingIndicatorHeight,
+                  ),
+                  activeShape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.all(
+                      Radius.circular(AppSpacing.introIndicatorRadius),
+                    ),
                   ),
                 ),
                 showBackButton: true,
