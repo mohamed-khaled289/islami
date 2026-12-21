@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_application_1/core/app_spacing.dart';
 import 'package:flutter_application_1/core/routing/router_generation_config.dart';
 
 void main() {
@@ -12,7 +13,7 @@ class IslamiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
-      designSize: const Size(430, 932),
+      designSize: const Size(AppSpacing.designWidth, AppSpacing.designHeight),
       minTextAdapt: true,
       splitScreenMode: true,
       builder: (_, child) {
