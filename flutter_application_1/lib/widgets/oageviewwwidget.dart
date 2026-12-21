@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/core/app_text_style.dart';
 import 'package:flutter_application_1/models/intromodel.dart';
 import 'package:introduction_screen/introduction_screen.dart';
-
-const Color _kGoldColor = Color(0xFFE2BE7F);
 
 PageViewModel build_page_view_model(
   BuildContext context,
@@ -34,11 +33,7 @@ PageViewModel build_page_view_model(
     titleWidget: Text(
       pageViewModelWrapper.title,
       textAlign: TextAlign.center,
-      style: const TextStyle(
-        fontSize: 22,
-        fontWeight: FontWeight.w700,
-        color: Colors.white,
-      ),
+      style: AppTextStyle.headlineForOnboarfingPage,
     ),
     bodyWidget: !hasDescription
         ? const SizedBox.shrink()
@@ -47,11 +42,7 @@ PageViewModel build_page_view_model(
             textAlign: TextAlign.center,
             style:
                 pageViewModelWrapper.descriptionStyle ??
-                const TextStyle(
-                  color: _kGoldColor,
-                  fontSize: 16,
-                  fontWeight: FontWeight.w500,
-                ),
+                AppTextStyle.headlineForOnboarfingPageDescription,
           ),
     useRowInLandscape: false,
   );
