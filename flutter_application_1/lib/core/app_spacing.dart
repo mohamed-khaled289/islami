@@ -91,4 +91,31 @@ class AppSpacing {
   static double get introPageTitleTopPadding => 40.h;
   static double get introPageTitleBottomPadding => 12.h;
   static double get introPageBodyHorizontalPadding => 24.w;
+
+  // Quran screen (sizes estimated from the design screenshot on
+  // 22 Dec 2026; Figma file itself is not accessible yet).
+  static const double quranBackgroundShadeOpacity = 0.88;
+  static double get appLogoHeaderWidth => 230.w;
+  static double get appLogoHeaderTopPadding => 24.h;
+  static double get quranSearchTopGapAfterLogo => 16.h;
+  static double get quranSearchBorderWidth => 1.r;
+  static double get quranSearchBorderRadius => 12.r;
+  static double get quranSearchIconBoxSize => 34.r;
+  static double get quranSearchIconRadius => 8.r;
+  static double get quranSearchIconPadding => 6.r;
+  static double get quranSectionTitleTopGap => 20.h;
+  static double get quranSectionTitleBottomGap => 12.h;
+  static double get quranRecentCardWidth => 280.w;
+  static double get quranRecentCardHeight => 150.h;
+  static double get quranRecentCardRadius => 16.r;
+  static double get quranRecentCardGap => 12.w;
+  static double get quranRecentCardPadding => 16.r;
+  static double get quranRecentCardImageWidth => 120.w;
+  static double get quranSuraRowVerticalPadding => 10.h;
+  static double get quranSuraNumberStarSize => 44.r;
+  static double get quranSuraNumberStarBorderWidth => 1.5.r;
+  static double get quranSuraNumberStarRadius => 6.r;
+  static double get quranSuraRowTextGap => 16.w;
+  static double get quranSuraRowDividerIndent => 60.w;
+  static double get quranListBottomPadding => 16.h;
 }
