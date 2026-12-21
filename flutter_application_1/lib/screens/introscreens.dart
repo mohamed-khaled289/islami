@@ -4,6 +4,7 @@ import 'package:flutter_application_1/core/app_constants.dart';
 import 'package:flutter_application_1/core/app_text_style.dart';
 import 'package:flutter_application_1/core/text_in_app.dart';
 import 'package:flutter_application_1/models/intromodel.dart';
+import 'package:flutter_application_1/screens/NavigationBarScreen.dart';
 import 'package:flutter_application_1/widgets/oageviewwwidget.dart';
 import 'package:introduction_screen/introduction_screen.dart';
 
@@ -32,7 +33,10 @@ class Introscreens extends StatelessWidget {
             Expanded(
               child: IntroductionScreen(
                 nextSemantic: TextInApp.nextButton,
-                next: Text(TextInApp.nextButton, style: AppTextStyle.navigationsButtonsForOnboarding),
+                next: Text(
+                  TextInApp.nextButton,
+                  style: AppTextStyle.navigationsButtonsForOnboarding,
+                ),
                 dotsDecorator: DotsDecorator(
                   activeColor: AppColors.primaryColor,
                   color: AppColors.indicatorColor,
@@ -43,7 +47,10 @@ class Introscreens extends StatelessWidget {
                   ),
                 ),
                 showBackButton: true,
-                back: Text(TextInApp.backButton, style: AppTextStyle.navigationsButtonsForOnboarding),
+                back: Text(
+                  TextInApp.backButton,
+                  style: AppTextStyle.navigationsButtonsForOnboarding,
+                ),
                 // ده اللي بيشيل الخط الأحمر: الـ dots ياخدوا مساحة أكبر
                 skipOrBackFlex: 1,
                 dotsFlex: 2,
@@ -61,8 +68,7 @@ class Introscreens extends StatelessWidget {
                     context,
                     const IntroModel(
                       title: TextInApp.welcomeToIslami,
-                      description:
-                          TextInApp.welcomeToIslamiDescription,
+                      description: TextInApp.welcomeToIslamiDescription,
                       image: AppConstants.onboardingKaaba,
                     ),
                   ),
@@ -78,8 +84,7 @@ class Introscreens extends StatelessWidget {
                     context,
                     const IntroModel(
                       title: TextInApp.bearish,
-                      description:
-                          TextInApp.bearishDescription,
+                      description: TextInApp.bearishDescription,
                       image: AppConstants.onboardingBearish,
                     ),
                   ),
@@ -87,8 +92,7 @@ class Introscreens extends StatelessWidget {
                     context,
                     const IntroModel(
                       title: TextInApp.holyQuranRadio,
-                      description:
-                          TextInApp.holyQuranRadioDescription,
+                      description: TextInApp.holyQuranRadioDescription,
                       image: AppConstants.onboardingQuranRadio,
                     ),
                   ),
@@ -99,6 +103,12 @@ class Introscreens extends StatelessWidget {
                   style: AppTextStyle.navigationsButtonsForOnboarding,
                 ),
                 onDone: () {
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => Navigationbarscreen(),
+                    ),
+                  );
                   // On button pressed
                 },
               ),
