@@ -1,6 +1,6 @@
 class AppConstants {
   static const String imagesPath = 'assets/images/';
-  static const String iconsPath = 'flutter_application_1/assets/images/';
+  static const String iconsPath = 'assets/icons/';
 
   // Backgrounds
   static const String appBackground = '${imagesPath}app_background.png';
@@ -80,5 +80,5 @@ class AppConstants {
   static const String radioIcon = '${iconsPath}radio_icon.svg';
   static const String sebhaIcon = '${iconsPath}sebha_icon.svg';
   static const String prayerTimeIcon = '${iconsPath}prayer_time_icon.svg';
-  static const String quranIcon = ' ${iconsPath}ic_quran.svg';
+  static const String quranIcon = 'assets/images/ic_quran.svg';
 }
