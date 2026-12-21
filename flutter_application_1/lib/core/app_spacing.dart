@@ -1,0 +1,63 @@
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+/// Spacing values for the Islami app, scaled once here with ScreenUtil
+/// (design size 430x932) so screens use names only.
+///
+/// NOTE: these values were taken from the source app implementation
+/// (a7medtahoun/islami) that was built from the Figma design, because
+/// reading the Figma file directly hit the Starter-plan MCP call limit
+/// before the UI screens could be read. Verify against Figma when the
+/// limit resets.
+class AppSpacing {
+  AppSpacing._();
+
+  // General screen padding (all onboarding pages).
+  static double get screenHorizontalPadding => 16.w;
+  static double get screenVerticalPadding => 16.h;
+
+  // Onboarding logo height (pages 2-5; page 1 logo is shorter).
+  static double get onboardingLogoHeight => 171.h;
+  static double get onboardingWelcomeLogoHeight => 151.h;
+
+  // Onboarding page 1 (welcome) gaps.
+  static double get onboardingWelcomeLogoToFrameGap => 118.h;
+  static double get onboardingWelcomeFrameToTitleGap => 117.13.h;
+
+  // Onboarding page 2 (kaaba) gaps.
+  static double get onboardingKaabaLogoToImageGap => 69.h;
+  static double get onboardingKaabaImageToTitleGap => 39.75.h;
+  static double get onboardingKaabaTitleToDescriptionGap => 39.75.h;
+
+  // Onboarding page 3 (reading the Quran) gaps.
+  static double get onboardingReadingLogoToImageGap => 50.5.h;
+  static double get onboardingReadingImageToTitleGap => 50.5.h;
+  static double get onboardingReadingTitleToDescriptionGap => 50.5.h;
+
+  // Onboarding page 4 (bearish) gaps.
+  static double get onboardingBearishLogoToImageGap => 56.h;
+  static double get onboardingBearishImageToTitleGap => 41.25.h;
+  static double get onboardingBearishTitleToDescriptionGap => 41.25.h;
+
+  // Onboarding page 5 (Quran radio) gaps.
+  static double get onboardingRadioLogoToImageGap => 41.25.h;
+  static double get onboardingRadioImageToTitleGap => 41.25.h;
+  static double get onboardingRadioTitleToDescriptionGap => 41.25.h;
+
+  // Onboarding bottom row: Back/Next/Finish button padding.
+  static double get onboardingNavButtonHorizontalPadding => 16.w;
+  static double get onboardingNavButtonVerticalPadding => 12.h;
+
+  // Onboarding page indicator dots.
+  static double get onboardingIndicatorActiveWidth => 18.w;
+  static double get onboardingIndicatorInactiveWidth => 7.w;
+  static double get onboardingIndicatorHeight => 7.h;
+  static double get onboardingIndicatorGap => 5.w;
+  static double get onboardingIndicatorRadius => 100.r;
+
+  // Quran screen search field.
+  static double get quranScreenHorizontalPadding => 20.w;
+  static double get quranSearchTopGap => 192.h;
+  static double get quranSearchFieldHeight => 55.h;
+  static double get quranSearchFieldRadius => 5.r;
+  static double get quranSearchIconSize => 14.r;
+}
