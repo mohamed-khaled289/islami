@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/app_colors.dart';
 import 'package:flutter_application_1/core/app_constants.dart';
+import 'package:flutter_application_1/screens/quran_page.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 class Navigationbarscreen extends StatefulWidget {
@@ -14,7 +15,7 @@ class _NavigationbarscreenState extends State<Navigationbarscreen> {
   int selectedindex = 0;
 
   final List<Widget> screens = const [
-    Center(child: Text('Quran')),
+    Quranpage(),
     Center(child: Text('Hadith')),
     Center(child: Text('Sebha')),
     Center(child: Text('Radio')),
