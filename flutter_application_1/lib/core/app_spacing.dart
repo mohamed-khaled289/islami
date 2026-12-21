@@ -6,10 +6,19 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 /// NOTE: these values were taken from the source app implementation
 /// (a7medtahoun/islami) that was built from the Figma design, because
 /// reading the Figma file directly hit the Starter-plan MCP call limit
-/// before the UI screens could be read. Verify against Figma when the
-/// limit resets.
+/// before the UI screens could be read. A second Figma link to the UI
+/// page (file h8Rh0xO1q3eISARZNspvY6) was also tried on 21 Dec 2026,
+/// but the connected Figma account has no access to that file, so no
+/// value below comes from Figma directly yet. Verify against Figma
+/// once access is granted or the limit resets.
 class AppSpacing {
   AppSpacing._();
+
+  // Design frame size the app was built against (source app code:
+  // ScreenUtilInit designSize). Raw values, not scaled: use for
+  // ScreenUtilInit(designSize: Size(designWidth, designHeight)).
+  static const double designWidth = 430;
+  static const double designHeight = 932;
 
   // General screen padding (all onboarding pages).
   static double get screenHorizontalPadding => 16.w;
