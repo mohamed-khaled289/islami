@@ -4,6 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 class AppFonts {
   // font Family in app
   static String fontFamily = "first";
+  static String jannaFontFamily = "Janna LT";
 
   //fontSize in app
   static double s36 = 36.sp;

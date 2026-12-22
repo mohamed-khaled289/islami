@@ -66,6 +66,7 @@ flutter:
   assets:
     - assets/images/
     - assets/icons/
+    - flutter_application_1/assets/Suras List.txt
 
   fonts:
     - family: first

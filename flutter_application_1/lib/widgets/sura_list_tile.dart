@@ -1,40 +1,30 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/core/app_spacing.dart';
-import 'package:flutter_application_1/core/app_text_style.dart';
-import 'package:flutter_application_1/models/sura_model.dart';
-import 'package:flutter_application_1/widgets/sura_number_star.dart';
 
-/// One row in the Suras List: number star, English name and verses
-/// count on the left, Arabic name on the right.
-class SuraListTile extends StatelessWidget {
-  final SuraModel sura;
+class SuraNumberStar extends StatelessWidget {
+  const SuraNumberStar({super.key, required this.number});
 
-  const SuraListTile({super.key, required this.sura});
+  final int number;
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: EdgeInsets.symmetric(
-        vertical: AppSpacing.quranSuraRowVerticalPadding,
+    return Container(
+      width: 48,
+      height: 48,
+      alignment: Alignment.center,
+      decoration: const ShapeDecoration(
+        shape: StarBorder(
+          points: 8,
+          innerRadiusRatio: 0.76,
+          side: BorderSide(color: Colors.white, width: 4),
+        ),
       ),
-      child: Row(
-        children: [
-          SuraNumberStar(number: sura.number),
-          SizedBox(width: AppSpacing.quranSuraRowTextGap),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(sura.englishName, style: AppTextStyle.surasName),
-                Text(
-                  '${sura.versesCount} Verses',
-                  style: AppTextStyle.versesNumberinSurasList,
-                ),
-              ],
-            ),
-          ),
-          Text(sura.arabicName, style: AppTextStyle.surasName),
-        ],
+      child: Text(
+        '$number',
+        style: const TextStyle(
+          color: Colors.white,
+          fontSize: 14,
+          fontWeight: FontWeight.bold,
+        ),
       ),
     );
   }

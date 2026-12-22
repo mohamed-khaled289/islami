@@ -36,13 +36,13 @@ class AppTextStyle {
   );
   static TextStyle mostRecentlySuras = TextStyle(
     fontSize: AppFonts.s24,
-    fontFamily: AppFonts.fontFamily,
+    fontFamily: AppFonts.jannaFontFamily,
     fontWeight: AppFonts.w700,
     color: AppColors.secondColor,
   );
   static TextStyle versesNumber = TextStyle(
     fontSize: AppFonts.s14,
-    fontFamily: AppFonts.fontFamily,
+    fontFamily: AppFonts.jannaFontFamily,
     fontWeight: AppFonts.w700,
     color: AppColors.secondColor,
   );
@@ -55,6 +55,12 @@ class AppTextStyle {
   static TextStyle surasName = TextStyle(
     fontSize: AppFonts.s20,
     fontFamily: AppFonts.fontFamily,
+    fontWeight: AppFonts.w700,
+    color: AppColors.whiteColor,
+  );
+  static TextStyle arabicSuraName = TextStyle(
+    fontSize: AppFonts.s20,
+    fontFamily: AppFonts.jannaFontFamily,
     fontWeight: AppFonts.w700,
     color: AppColors.whiteColor,
   );

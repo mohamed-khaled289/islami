@@ -9,6 +9,7 @@ class AppConstants {
       '${imagesPath}onboarding_welcome_frame.png';
   static const String hadithScreenBackground =
       '${imagesPath}hadith_screen_background.png';
+
   static const String hadithCardBackground =
       '${imagesPath}hadith_card_background.png';
   static const String moreScreenBackground =
