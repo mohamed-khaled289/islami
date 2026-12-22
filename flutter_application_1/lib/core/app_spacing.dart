@@ -94,7 +94,7 @@ class AppSpacing {
 
   // Quran screen (sizes estimated from the design screenshot on
   // 22 Dec 2026; Figma file itself is not accessible yet).
-  static const double quranBackgroundShadeOpacity = 0.88;
+  static const double quranBackgroundShadeOpacity = 0.93;
   static double get appLogoHeaderWidth => 230.w;
   static double get appLogoHeaderTopPadding => 24.h;
   static double get quranSearchTopGapAfterLogo => 16.h;
