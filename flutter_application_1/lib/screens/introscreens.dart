@@ -6,6 +6,7 @@ import 'package:flutter_application_1/core/app_text_style.dart';
 import 'package:flutter_application_1/core/text_in_app.dart';
 import 'package:flutter_application_1/models/intromodel.dart';
 import 'package:flutter_application_1/screens/NavigationBarScreen.dart';
+import 'package:flutter_application_1/widgets/app_logo_header.dart';
 import 'package:flutter_application_1/widgets/oageviewwwidget.dart';
 import 'package:introduction_screen/introduction_screen.dart';
 
@@ -22,14 +23,7 @@ class Introscreens extends StatelessWidget {
         child: Column(
           children: [
             // اللوجو ثابت فوق
-            SizedBox(
-              height: screenSize.height * AppSpacing.introLogoHeightRatio,
-              child: Image.asset(
-                AppConstants.islamiLogo,
-                width: screenSize.width * AppSpacing.introLogoWidthRatio,
-                fit: BoxFit.contain,
-              ),
-            ),
+            AppLogoHeader(),
             // الانترو سكرين بياخد باقي المساحة بس
             Expanded(
               child: IntroductionScreen(
