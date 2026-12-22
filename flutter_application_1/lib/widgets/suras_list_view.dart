@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/app_colors.dart';
 import 'package:flutter_application_1/core/app_spacing.dart';
 import 'package:flutter_application_1/models/sura_model.dart';
-import 'package:flutter_application_1/widgets/rectanglecard.dart';
+import 'package:flutter_application_1/widgets/sura_list_tile.dart';
 
 /// Vertical Suras List with a divider between rows.
 class SurasListView extends StatelessWidget {
