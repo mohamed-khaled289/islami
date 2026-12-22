@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/app_colors.dart';
 import 'package:flutter_application_1/core/app_constants.dart';
-import 'package:flutter_application_1/screens/quranpage.dart';
+import 'package:flutter_application_1/screens/quran_page.dart';
 import 'package:flutter_application_1/widgets/app_logo_header.dart';
+import 'package:flutter_application_1/widgets/quran_background.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -29,23 +30,19 @@ class _NavigationbarscreenState extends State<Navigationbarscreen> {
     return Scaffold(
       body: Stack(
         children: [
-          Positioned.fill(
-            child: Image.asset(AppConstants.appBackground, fit: BoxFit.cover),
-          ),
-          Positioned.fill(
-            child: Container(
-              color: AppColors.secondColor.withValues(alpha: 0.94),
-            ),
-          ),
+          const Positioned.fill(child: QuranBackground()),
           Padding(
-            padding: EdgeInsets.only(top: 30.h),
+            padding: EdgeInsets.only(top: 151.h),
             child: screens[selectedindex],
           ),
           const Positioned(
             top: 0,
             left: 0,
             right: 0,
-            child: SafeArea(bottom: false, child: AppLogoHeader()),
+            child: SafeArea(
+              bottom: false,
+              child: AppLogoHeader(),
+            ),
           ),
         ],
       ),
