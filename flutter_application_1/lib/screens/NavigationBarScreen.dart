@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/core/app_colors.dart';
 import 'package:flutter_application_1/core/app_constants.dart';
-import 'package:flutter_application_1/screens/quran_page.dart';
+import 'package:flutter_application_1/screens/quranpage.dart';
 import 'package:flutter_application_1/widgets/app_logo_header.dart';
 import 'package:flutter_application_1/widgets/quran_background.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
