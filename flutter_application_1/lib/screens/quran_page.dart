@@ -10,6 +10,11 @@ import 'package:flutter_application_1/widgets/suras_list_view.dart';
 
 /// Quran tab: fixed logo, sura search, Most Recently cards and the
 /// full Suras List over the shaded background.
+///
+/// The search field, the section titles and the Suras List scroll as a
+/// single view. When the list had only the space left under the header
+/// it collapsed to a few pixels as soon as the keyboard opened, which
+/// made the list unusable while searching.
 class Quranpage extends StatefulWidget {
   const Quranpage({super.key});
 
@@ -38,32 +43,38 @@ class _QuranpageState extends State<Quranpage> {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        SizedBox(height: AppSpacing.quranSearchTopGapAfterLogo),
-        Padding(
-          padding: EdgeInsets.symmetric(
-            horizontal: AppSpacing.quranScreenHorizontalPadding,
+    return CustomScrollView(
+      slivers: [
+        SliverToBoxAdapter(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              SizedBox(height: AppSpacing.quranSearchTopGapAfterLogo),
+              Padding(
+                padding: EdgeInsets.symmetric(
+                  horizontal: AppSpacing.quranScreenHorizontalPadding,
+                ),
+                child: QuranSearchField(
+                  onChanged: (value) {
+                    setState(() {
+                      searchText = value.trim();
+                    });
+                  },
+                ),
+              ),
+              QuranSectionTitle(
+                title: TextInApp.mostRecently,
+                style: AppTextStyle.mostRecentlyStyle,
+              ),
+              const RecentlySurasList(suraNumbers: recentlySuraNumbers),
+              QuranSectionTitle(
+                title: TextInApp.surasList,
+                style: AppTextStyle.surasList,
+              ),
+            ],
           ),
-          child: QuranSearchField(
-            onChanged: (value) {
-              setState(() {
-                searchText = value.trim();
-              });
-            },
-          ),
         ),
-        QuranSectionTitle(
-          title: TextInApp.mostRecently,
-          style: AppTextStyle.mostRecentlyStyle,
-        ),
-        const RecentlySurasList(suraNumbers: recentlySuraNumbers),
-        QuranSectionTitle(
-          title: TextInApp.surasList,
-          style: AppTextStyle.surasList,
-        ),
-        Expanded(child: SurasListView(suras: filteredSuras)),
+        SurasSliverList(suras: filteredSuras),
       ],
     );
   }

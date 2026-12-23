@@ -111,6 +111,7 @@ class AppSpacing {
   static double get quranRecentCardGap => 12.w;
   static double get quranRecentCardPadding => 16.r;
   static double get quranRecentCardImageWidth => 120.w;
+  static double get quranRecentCardTextGap => 10.h;
   static double get quranSuraRowVerticalPadding => 10.h;
   static double get quranSuraNumberStarSize => 44.r;
   static double get quranSuraNumberStarBorderWidth => 1.5.r;

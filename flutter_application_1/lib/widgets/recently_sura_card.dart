@@ -25,24 +25,31 @@ class RecentlySuraCard extends StatelessWidget {
       child: Row(
         children: [
           Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Text(
-                  sura.englishName,
-                  style: AppTextStyle.mostRecentlySuras,
-                ),
-                Text(
-                  sura.arabicName,
-                  style: AppTextStyle.mostRecentlySuras,
-                ),
-                const Spacer(),
-                Text(
-                  '${sura.versesCount} Verses',
-                  style: AppTextStyle.versesNumber,
-                ),
-              ],
+            // FittedBox keeps the text block inside the card whatever
+            // the font metrics are, instead of overflowing the fixed
+            // card height.
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: Alignment.centerLeft,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    sura.englishName,
+                    style: AppTextStyle.mostRecentlySuras,
+                  ),
+                  Text(
+                    sura.arabicName,
+                    style: AppTextStyle.mostRecentlySuras,
+                  ),
+                  SizedBox(height: AppSpacing.quranRecentCardTextGap),
+                  Text(
+                    '${sura.versesCount} Verses',
+                    style: AppTextStyle.versesNumber,
+                  ),
+                ],
+              ),
             ),
           ),
           Image.asset(
